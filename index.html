@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Management System</h1>
+
+    <div class="container">
+
+        <h2>Add Student</h2>
+
+        <input type="text" id="studentId" placeholder="Student ID">
+
+        <input type="text" id="studentName" placeholder="Student Name">
+
+        <input type="text" id="course" placeholder="Course">
+
+        <button onclick="addStudent()">Add Student</button>
+
+        <hr>
+
+        <h2>Search Student</h2>
+
+        <input type="text" id="searchId" placeholder="Enter Student ID">
+
+        <button onclick="searchStudent()">Search</button>
+
+        <button onclick="deleteStudent()">Delete</button>
+
+        <hr>
+
+        <h2>Student Details</h2>
+
+        <div id="studentList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
