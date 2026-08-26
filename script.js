@@ -11,11 +11,21 @@ function addStudent() {
         return;
     }
 
+    let existingStudent = students.find(function(student) {
+    return student.id === id;
+});
+
+if (existingStudent) {
+    alert("Student ID already exists.");
+    return;
+}
+
     students.push({
         id: id,
         name: name,
         course: course
     });
+
 
     alert("Student added successfully!");
 
